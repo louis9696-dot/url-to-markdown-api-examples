@@ -1,4 +1,3 @@
-# 如果本地有这个仓库目录，直接覆盖提交
 cat <<'EOF' > README.md
 Convert any public webpage URL into clean, LLM-ready Markdown with optional metadata.
 
