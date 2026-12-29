@@ -1,6 +1,8 @@
+# 如果本地有这个仓库目录，直接覆盖提交
+cat <<'EOF' > README.md
 Convert any public webpage URL into clean, LLM-ready Markdown with optional metadata.
 
-- **RapidAPI Hub (500 free req/mo):** https://rapidapi.com/
+- **RapidAPI Hub (500 free req/mo):** https://rapidapi.com/LohWeiKhin/api/url-to-markdown-api3
 - **Modes:** `auto` (default: fast first, fallback to browser), `fast` (HTTP + trafilatura), `browser` (Playwright JS rendering; `render` accepted as an alias)
 
 ## 1. cURL Quickstart
