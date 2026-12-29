@@ -1,4 +1,3 @@
-cat <<'EOF' > README.md
 Convert any public webpage URL into clean, LLM-ready Markdown with optional metadata.
 
 - **RapidAPI Hub (500 free req/mo):** https://rapidapi.com/LohWeiKhin/api/url-to-markdown-api3
