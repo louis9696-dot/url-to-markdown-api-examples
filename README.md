@@ -1,8 +1,6 @@
-# URL to Markdown API — Examples & n8n Template
-
 Convert any public webpage URL into clean, LLM-ready Markdown with optional metadata.
 
-- **RapidAPI Hub (500 free req/mo):** <你的RapidAPI链接>
+- **RapidAPI Hub (500 free req/mo):** https://rapidapi.com/
 - **Modes:** `auto` (default: fast first, fallback to browser), `fast` (HTTP + trafilatura), `browser` (Playwright JS rendering; `render` accepted as an alias)
 
 ## 1. cURL Quickstart
