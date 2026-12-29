@@ -8,20 +8,44 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
-            { "name": "X-RapidAPI-Host", "value": "url-to-markdown-api3.p.rapidapi.com" }
+            {
+              "name": "X-RapidAPI-Key",
+              "value": "YOUR_RAPIDAPI_KEY"
+            },
+            {
+              "name": "X-RapidAPI-Host",
+              "value": "url-to-markdown-api3.p.rapidapi.com"
+            }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"url\": \"https://docs.python.org/3/library/asyncio.html\",\n  \"mode\": \"auto\",\n  \"include_metadata\": true\n}"
+        "jsonBody": "{\n  \"url\": \"https://docs.python.org/3/library/asyncio.html\",\n  \"mode\": \"auto\",\n  \"include_metadata\": true\n}",
+        "options": {
+          "timeout": 60000,
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 1000
+            }
+          }
+        }
       },
       "id": "http-request-md",
       "name": "URL to Markdown",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [420, 300]
+      "position": [
+        420,
+        300
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
     }
   ],
-  "connections": {}
+  "connections": {},
+  "settings": {
+    "executionOrder": "v1"
+  }
 }
