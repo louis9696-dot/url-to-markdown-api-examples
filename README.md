@@ -6,12 +6,12 @@ Convert any public webpage URL into clean, LLM-ready Markdown with optional meta
 ## 1. cURL Quickstart
 
 ```bash
-curl -X POST "[https://url-to-markdown-api3.p.rapidapi.com/v1/extract](https://url-to-markdown-api3.p.rapidapi.com/v1/extract)" \
+curl -X POST "https://url-to-markdown-api3.p.rapidapi.com/v1/extract" \
   -H "Content-Type: application/json" \
   -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
   -H "X-RapidAPI-Host: url-to-markdown-api3.p.rapidapi.com" \
   -d '{
-    "url": "[https://docs.python.org/3/library/asyncio.html](https://docs.python.org/3/library/asyncio.html)",
+    "url": "https://docs.python.org/3/library/asyncio.html",
     "mode": "auto",
     "include_metadata": true
   }'
