@@ -1,2 +1,19 @@
-# url-to-markdown-api-examples
-Python, Node.js, cURL, and n8n examples for the URL to Markdown API (LLM &amp; RAG web scraper with free tier).
+# URL to Markdown API — Examples & n8n Template
+
+Convert any public webpage URL into clean, LLM-ready Markdown with optional metadata.
+
+- **RapidAPI Hub (500 free req/mo):** <你的RapidAPI链接>
+- **Modes:** `auto` (default: fast first, fallback to browser), `fast` (HTTP + trafilatura), `browser` (Playwright JS rendering; `render` accepted as an alias)
+
+## 1. cURL Quickstart
+
+```bash
+curl -X POST "[https://url-to-markdown-api3.p.rapidapi.com/v1/extract](https://url-to-markdown-api3.p.rapidapi.com/v1/extract)" \
+  -H "Content-Type: application/json" \
+  -H "X-RapidAPI-Key: YOUR_RAPIDAPI_KEY" \
+  -H "X-RapidAPI-Host: url-to-markdown-api3.p.rapidapi.com" \
+  -d '{
+    "url": "[https://docs.python.org/3/library/asyncio.html](https://docs.python.org/3/library/asyncio.html)",
+    "mode": "auto",
+    "include_metadata": true
+  }'
