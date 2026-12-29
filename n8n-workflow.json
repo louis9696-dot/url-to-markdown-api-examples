@@ -1,0 +1,27 @@
+{
+  "name": "URL to Markdown (RapidAPI)",
+  "nodes": [
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://url-to-markdown-api3.p.rapidapi.com/v1/extract",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "X-RapidAPI-Key", "value": "YOUR_RAPIDAPI_KEY" },
+            { "name": "X-RapidAPI-Host", "value": "url-to-markdown-api3.p.rapidapi.com" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"url\": \"https://docs.python.org/3/library/asyncio.html\",\n  \"mode\": \"auto\",\n  \"include_metadata\": true\n}"
+      },
+      "id": "http-request-md",
+      "name": "URL to Markdown",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [420, 300]
+    }
+  ],
+  "connections": {}
+}
